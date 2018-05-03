@@ -6,3 +6,10 @@ This app is provide a basic advertising process where the user is able to upload
 
 Once a post has been added, it will be listed on a page with all the other advertisements on the available or wanted pages. 
 
+Now, let me explain the ins and the outs of the functionality of each page I've created for this app. 
+
+# Home Page
+### Screenshot
+
+For the Home Page, there isn't really much to it other than a couple of ion-cards that are links to the listing pages. 
+
