@@ -8,6 +8,6 @@
 
 * This app is provide a basic advertising process where the user is able to upload a post to advertise an availability they may have or if they are on the house hunt. 
 
-* Once a post has been added, it will be listed on a page with all the other advertisements on the available or wanted pages. 
+* Once a post has been added, it will be listed on a page with all the other advertisements on the available or wanted pages to allow the user to browse through the ads posted. 
 
 Please do navigate through the different Wiki pages and let me explain the ins and the outs of the functionality of each page I've created for this app. 
