@@ -1,5 +1,5 @@
 Once you click on the Wanted card from the home screen, you will be navigated to a page that should look like this.
-Screenshot
+## Screenshot
 ### Make a post
 
 * Similar to the Available page, the first thing you will see on this page is a button which allows you make a post to display on the page.
