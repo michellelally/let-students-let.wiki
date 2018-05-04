@@ -30,4 +30,3 @@ Please do navigate through the different Wiki pages and let me explain the ins a
 * Allow the user to upload multiple photos of a room/house instead of just one.
 * Functionality for removing posts would be essential once I am able to display multpiple ads.
 * Using the phones location hardware for getting where the accommodation is available. 
-* 
