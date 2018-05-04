@@ -6,8 +6,5 @@ Screenshot
 * When it is clicked, is called the openWantedPost() method and then calls the push() method to push the page onto the stack.
 
 ### The listings
-* There is very little difference between the functionality of the Wanted and Available listings pages. For a detailed explanation of 
-    Using the ion-cards element for outputting information that is inputted by the user, this page will display any listing that has been posted in a nice tidy layout.
-    I used the Storage plugin from Ionic to store the data from the input fields on the page where the user posts listings which I then used the get() method to pull the data from storage and store it in a local instance variable.
-    This method is called using the Lifecycle events which fires an event during navigation. I made use of the ionViewDidEnter() method for this functionality which runs each time the page is about to be entered.
-    The ngModel directive available to use from Angular allowed me to bind the data from the local variables on the .ts page and display the value of it on the .html file.
+* There is very little difference between the functionality of the Wanted and Available listings pages. For a detailed explanation of how this page works, please refer to [the Wiki for the Available Page.](https://github.com/michellelally/LetStudentsLet/wiki/Available)
+* The only distinctive changes made is I didn't feel there was need for displaying an image and different information is required for posting an ad to the listings.
