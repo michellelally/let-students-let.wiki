@@ -20,11 +20,13 @@ Once the user clicks on the 'Make a post' button from the Available page, this p
 ### takePhoto() method.
 * Inside this method an array of type CameraOptions is created which defines settings that you need to pass to the camera.
 * This is needed to define the quality, what format you want the photo to be returned in, the images file encoding and the type of media you are selecting the image from.
+
 * The image and its data has to then be stored to a variable of your choice for outputting to the screen.
 ![Take Photo](https://github.com/michellelally/LetStudentsLet/blob/master/Screenshots/31776072_10209787941769904_1679049148621389824_n.png)
 ### choosePhoto() method.
 * This method is almost identical to the takePhoto() method. There is only one change that has to be made in the CameraOptions array.
 * It doesn't require a media type but instead the source of the picture needs to be set.
+
 ![Choose Photo](https://github.com/michellelally/LetStudentsLet/blob/master/Screenshots/31889036_10209787942449921_3234533574195544064_n.png)
 ## **Note:**
 * Ionic Docs states that this feature is supported on Android, IOS, Browser and Windows, however, it doesn't allow you to upload images from your PC when it is run in a browser which makes the listings pages look quite bare without a photo.
