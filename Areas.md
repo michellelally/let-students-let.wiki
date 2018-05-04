@@ -1,6 +1,7 @@
 This is a provider which I used to get the information from the web and manipulate the data to provide information in my project.
 
 ### Screenshot
+![JSON Blob](https://github.com/michellelally/LetStudentsLet/blob/master/Screenshots/JSON.png)
 
 * This is the API I created using [www.jsonblob.com](JSON Blob).
 * It stores an array called 'areas' which lists name of all the suburbs in Galway City.
