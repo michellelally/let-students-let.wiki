@@ -2,7 +2,7 @@
 
 ### 'Let Students Let' is an app designed for the students of Galway City who are continuously struggling with the lack of accommodation and suitable housing.
 
-**I have created this on behalf of the project our year was assigned as part of our Mobile Applications Development Project.**
+**I have created this on behalf of the project my course as assigned as part of our Mobile Applications Development Project.**
 
 This app is provide a basic advertising process where the user is able to upload a post to advertise an availability they may have or if they are on the house hunt. 
 
