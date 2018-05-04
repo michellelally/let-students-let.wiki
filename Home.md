@@ -19,6 +19,7 @@ Please do navigate through the different Wiki pages and let me explain the ins a
 * The closest I got to getting it working, was using navCtrl to push the array and then storing it to a local array using navParams.get(). It ran a couple of times, but then I just kept getting an 'invalid link' error. 
 * I also tried setting the array in storage and I seen online that a lot of people suggested JSON.stringify() to store it then getting the information using JSON.parse() which also proved to be unsuccessful.
 * I began to run out of time to get the rest of the project completed and decided to keep working on how to improve this and get a better understanding of how it works.
+* Please refer to my [Screenshots folder](https://github.com/michellelally/LetStudentsLet/tree/master/Screenshots) for pictures of some code snippets of what I was doing and maybe let me know what I was doing wrong.
 
 ### Conclusion
 * There are so many features I would've loved to include in my project. Unfortunately, with having several exams, other project deadlines and my current skill set, I didn't have enough time or knowledge to implement them all.
