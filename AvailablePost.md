@@ -9,7 +9,7 @@ Once the user clicks on the 'Make a post' button from the Available page, this p
 ### Ionic Native - Camera
 * You will notice after the input fields, there are two buttons labelled 'Take photo' and 'Choose from gallery'.
 * Using the Cordova Plugin, clicking on these buttons will allow the user to take photos or upload a photo they have stored in their gallery. 
-* [Ionic Docs on Camera](https://ionicframework.com/docs/native/camera/) gave me all of the information I required to allow this operation. 
+* [Ionic Docs on Camera](https://ionicframework.com/docs/native/camera/) gave me all of the information I required to allow this feature. 
 * This plugin provides you with the getPicture() method which passes a parameter of options that are necessary to allow the app to use the devices camera.
 
 ### takePhoto() method.
@@ -17,8 +17,11 @@ Once the user clicks on the 'Make a post' button from the Available page, this p
 * This is needed to define the quality, what format you want the photo to be returned in, the images file encoding and the type of media you are selecting the image from.
 * The image and its data has to then be stored to a variable of your choice for outputting to the screen.
 
+### choosePhoto() method.
+* This method is almost identical to the takePhoto() method. There is only one change that has to be made in the CameraOptions array.
+* It doesn't require a media type but instead the source of the picture needs to be set.
 
 **Note:**
-* Supported platforms
-
-* It is very simple navigation but in my opinion, it looks neat and appealing.
+* Ionic Docs states that this feature is supported on Android, IOS, Browser and Windows, however, it doesn't allow you to upload images from your PC when it is run in a browser which makes the listings pages look quite bare without a photo.
+* This is why I recommend this app is run using a mobile device.
+* I only allowed for one photo to be uploaded at a time because it just seemed a bit unnecessary and it would have complicated things when displaying the image on the ion-card on the Available page.
