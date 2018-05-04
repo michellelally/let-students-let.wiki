@@ -21,7 +21,7 @@ Once the user clicks on the 'Make a post' button from the Available page, this p
 * This method is almost identical to the takePhoto() method. There is only one change that has to be made in the CameraOptions array.
 * It doesn't require a media type but instead the source of the picture needs to be set.
 
-**Note:**
+## **Note:**
 * Ionic Docs states that this feature is supported on Android, IOS, Browser and Windows, however, it doesn't allow you to upload images from your PC when it is run in a browser which makes the listings pages look quite bare without a photo.
 * This is why I recommend this app is run using a mobile device.
 * I only allowed for one photo to be uploaded at a time because it just seemed a bit unnecessary and it would have complicated things when displaying the image on the ion-card on the Available page.
