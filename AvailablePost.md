@@ -6,6 +6,11 @@ Once the user clicks on the 'Make a post' button from the Available page, this p
 * Each input field is given a type and uses the ngModel directive to bind the value of the input filed to the instance variables on the .ts file which is then saved in the apps local storage and also to an array.
 * I tried to use as many different types of input as I possibly could and see how the ngModel directive worked for each type and to try make it realistic by gathering information that would be necessary if you were actually advertising accommodation. 
 
+### JSON Data
+* On this page I use the Lifecycle event, ionViewDidLoad() which runs when the page is loaded.
+* Inside this method, I am calling the getAreasData() method from the AreasProvider which calls the subscribe() method this assign an array with the the data from the web.
+* I then use this data to populate an ion-select element which is basically a drop-down list of the areas in Galway City.
+
 ### Ionic Native - Camera
 * You will notice after the input fields, there are two buttons labelled 'Take photo' and 'Choose from gallery'.
 * Using the Cordova Plugin, clicking on these buttons will allow the user to take photos or upload a photo they have stored in their gallery. 
