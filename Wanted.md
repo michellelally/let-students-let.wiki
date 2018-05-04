@@ -1,6 +1,6 @@
 Once you click on the Wanted card from the home screen, you will be navigated to a page that should look like this.
 ## Screenshot
-![Wanted Page](https://github.com/michellelally/LetStudentsLet/blob/master/Screenshots/31484667_10209787943489947_6301801352150384640_n.png)
+![Wanted Page](https://github.com/michellelally/LetStudentsLet/blob/master/Screenshots/31855773_10209787941569899_6782143940414930944_n.png)
 ### Make a post
 
 * Similar to the Available page, the first thing you will see on this page is a button which allows you make a post to display on the page.
