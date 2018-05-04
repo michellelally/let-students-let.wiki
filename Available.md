@@ -2,6 +2,7 @@
 Once you click on the Available card from the home screen, you will be navigated to a page that should look like this. 
 
 ### Screenshot
+![Available Page](https://github.com/michellelally/LetStudentsLet/blob/master/Screenshots/31919359_10209787942169914_8237770750019239936_n.png)
 
 ### Make a post
 * The first element on this page is an ion-button labelled 'Make a post'.
