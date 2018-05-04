@@ -6,6 +6,8 @@
 
 ## How it works: 
 
+
+***
 This app is provide a basic advertising process where the user is able to upload a post to advertise an availability they may have or if they are on the house hunt. 
 
 Once a post has been added, it will be listed on a page with all the other advertisements on the available or wanted pages. 
